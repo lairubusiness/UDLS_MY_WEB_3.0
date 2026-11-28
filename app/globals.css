@@ -272,7 +272,7 @@ html.loading{overflow:hidden}
   .hero-copy,.about-grid,.exp,.contact,.edu-top{grid-template-columns:1fr}
   .cta{justify-content:flex-start}
   .hero-side{display:contents}
-  .orb{order:-1;justify-self:end}
+  .orb{display:none}
   .cta{order:1}
   .pscroll{height:auto!important}
   .psticky{position:static;height:auto;min-height:0}
@@ -302,9 +302,6 @@ html.loading{overflow:hidden}
   .clist li{grid-template-columns:1fr auto}
   .clist small{grid-column:1/-1}
   .gcols{gap:36px}
-}
-@media(max-width:760px){
-  .orb{display:none}
 }
 @media(max-width:520px){
   .wrap{width:calc(100% - 32px)}
