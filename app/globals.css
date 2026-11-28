@@ -303,6 +303,9 @@ html.loading{overflow:hidden}
   .clist small{grid-column:1/-1}
   .gcols{gap:36px}
 }
+@media(max-width:760px){
+  .orb{display:none}
+}
 @media(max-width:520px){
   .wrap{width:calc(100% - 32px)}
   .greet{gap:10px}
