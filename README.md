@@ -1,41 +1,39 @@
-# U.D Lahiru Sandaruwan Portfolio Website
+# Lahiru Sandaruwan Portfolio (Next.js)
 
-A modern Next.js portfolio website with dark/light mode, animated background, 3D-style UI cards, mobile bottom dock, responsive layout, project showcase, skills, education, professional experience, and contact sections.
+Stack: HTML · CSS · JavaScript · React · Next.js (App Router)
 
-## Tech Stack
-
-- Next.js 14
-- React 18
-- Tailwind CSS
-- CSS animations and canvas particle background
-- Cloudinary-hosted profile image and company logo
-
-## Run Locally
+## Run
 
 ```bash
 npm install
-npm run dev
+npm run dev      # http://localhost:3000
+npm run build    # production build
+npm start        # serve the production build
 ```
 
-Open `http://localhost:3000` in your browser.
+## Structure
 
-## Build
-
-```bash
-npm run build
-npm start
+```
+app/
+  layout.js        <html>, <head>, fonts, title and description
+  page.js          puts the sections together in order
+  globals.css      the full stylesheet (unchanged from the original)
+components/
+  Overlays.js      loader, stardust canvas, page curtain
+  Nav.js Hero.js About.js Skills.js Experience.js
+  Projects.js Education.js Contact.js Footer.js
+  ui.js            logo mark, pixel button label, SVG sprite
+  Effects.js       client component that starts all animations
+lib/
+  portfolio.js     every animation and interaction (stardust portrait,
+                   pixel buttons, project dissolve, curtain navigation,
+                   forms, glass sheen), with cleanup for React
+data/
+  content.js       projects, skills, education, stack list, image paths
+public/images/
+  portrait.webp    hero portrait (same image the original embedded)
+  logo.png         LD logo (same image the original embedded)
 ```
 
-## Deploy to Vercel
-
-1. Upload this project to GitHub.
-2. Connect the repository to Vercel.
-3. Keep the default Next.js build settings.
-4. Deploy.
-
-## Main Custom Files
-
-- `data/profile.js` — all personal details, skills, education, services, and projects.
-- `app/page.jsx` — main page structure.
-- `app/globals.css` — full UI styling, 3D effects, responsive design, and theme styles.
-- `components/` — reusable website sections.
+To edit text, projects, skills or education, change `data/content.js` or the
+matching component. The original single file `index (4).html` is kept for reference.
